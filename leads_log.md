@@ -2481,3 +2481,85 @@ _All YC startups → visa: silent, small startup (OPT needs no sponsorship, gene
 - **CADENCE:** fifth 30-day backfill in ~5 days — near-total overlap. Net-new this run was smaller (~20 rows) because BCG X's Aug-19 fan-out and the insurance-Associate wave were already captured 08-20; jobright depth only advanced to Aug 25. Keep the daily pass short — dedup will drop most rows outright.
 
 ---
+
+## Run: 2026-08-30 17:10 (DEEP BACKFILL — 30 day window)
+
+**One-time DEEP BACKFILL, not the daily 24h pass** — window is the last **30 days (≈Jul 31 – Aug 30 2026)**. Every lead is cross-checked against the FULL prior log (company + role + link); exact repeats dropped. ~625 distinct posting links were already in the log historically → this list is curated net-new, not padded.
+
+### Coverage & honesty notes (READ before trusting anything below)
+- **Sources covered FULLY (machine-read, HTTP 200 via `curl` on `raw.githubusercontent.com` + local Python parse):**
+  - `jobright-ai/2026-Engineering-New-Grad` (**master**, 8,527 lines) — richest FTE AI/ML/DE source.
+  - `jobright-ai/2026-Data-Analysis-New-Grad` (**master**) and `jobright-ai/2026-Business-Analyst-New-Grad` (**master**).
+  - `speedyapply/2027-AI-College-Jobs` `NEW_GRAD_USA.md` + `README.md` (**main**) — note: this repo has rolled to the **2027** cycle and its "new grad" file is now almost entirely **Summer/Spring 2027 internships** (see Internships note below).
+- **WebSearch (works):** used to locate the HN "Who is hiring? (August 2026)" thread and scan startup job boards.
+- **BLOCKED THIS RUN — could NOT cover (egress proxy 403 / EGRESS_BLOCKED on both `curl` and WebFetch):**
+  - `news.ycombinator.com` and `hnhiring.com` — **HN "Who is hiring? (August 2026)" NOT readable this run.** Thread exists (`id=49156683`) but body inaccessible. **Not covered.**
+  - `jobright.ai` job-detail pages — so the jobright rows below are **company/role/location/date from the tracker table only; the JD text (visa language, exact YoE) could NOT be opened.** Visa buckets are **inferred**, not JD-verified.
+  - All direct ATS domains (`jobs.ashbyhq.com`, `job-boards.greenhouse.io`, `jobs.lever.co`, `*.myworkdayjobs.com`, `career-*.icims.com`) — 403 via curl AND WebFetch. **No JD-level visa/sponsorship verification was possible for ANY lead this run.**
+  - `startup.jobs`, `simplify.jobs` — blocked. Community boards (Reddit/Discord/Slack) — not fetchable via egress; **not covered this run.**
+- **Net:** every "visa posture" below is inferred from company type + role, NOT read from a JD. Every row marked **verify** must be opened manually before applying.
+
+### Internships note (why they're not in the tiers)
+The speedyapply AI file is now dominated by **Summer/Spring/Winter 2027 internships** (2027/2028 grads). The candidate **graduated May 2026 and is on F-1 OPT from Jul 2026** → not eligible for enrolled-student internships. So internships are intentionally **excluded from the FTE tiers**. A handful of near-term co-ops (Audax Group AI/Data Co-Ops, Boston; Fall-2026 AI intern cohorts at Excellus/Univera/ABB/NobleReach) exist but require current student status → **not fits**; logged here only so future runs don't re-surface them as "new."
+
+### Tier 1 — Hot & strong fit (applied-AI/ML eng, entry-level, startup or non-mega, visa likely-OK or verify)
+
+| Company | What they do / size | Role | Direct link | Posted (basis) | Visa posture | Fit note | Source |
+|---|---|---|---|---|---|---|---|
+| Fieldguide | AI platform for audit/advisory firms; Series B startup | AI Engineer | https://jobright.ai/jobs/info/6a1dca783e538a28c204bdab | Aug 27 (tracker date) | Silent, small/startup — likely OK | Applied-AI product eng at an LLM-native startup — bull's-eye for RAG/LLM shipping background; gap: JD unread, seniority unconfirmed | jobright Eng tracker |
+| Clera | Early-stage startup (SF) | Founding AI Engineer | https://jobright.ai/jobs/info/6a7bbe4b77e6b569c61c24f5 | Aug 29 (tracker date) | Silent, small/startup — likely OK | "Founding AI Engineer" = end-to-end applied-AI ownership, exactly the profile; gap: founding roles often want 2-3 yrs, verify entry-fit | jobright Eng tracker |
+| Nextpower | Startup (Fremont, CA) | Forward Deployed Engineer (AI) | https://jobright.ai/jobs/info/6a5e3ebdf3674a0545d27c8b | Aug 28 (tracker date) | Silent, small/startup — likely OK | FDE(AI) is on the target-title list; customer-facing AI deployment fits the "ship real systems" angle | jobright Eng tracker |
+| Aircall | Cloud phone/SaaS for SMBs; growth-stage (~800) | Forward Deployed Engineer (AI Solutions) – NA West | https://jobright.ai/jobs/info/6a8fc4c92e254e06fb9ee2ce | Aug 26 (tracker date) | Silent, larger company — verify | On-target FDE-AI title at a scaled startup; strong applied-AI + customer-facing fit | jobright Eng tracker |
+| OneStream Software | Corporate performance mgmt software; public, mid-large | Associate AI Engineer | https://jobright.ai/jobs/info/6a91cc1ed18f75674827a429 | Aug 28 (tracker date) | Silent, larger company — verify | "Associate" = genuinely entry-level AI eng; enterprise SaaS; also has an "AI Engineer" (Birmingham, MI) req below | jobright Eng tracker |
+| OneStream Software | Corporate performance mgmt software; public, mid-large | AI Engineer | https://jobright.ai/jobs/info/6a8f13d3382b237ac80c41a7 | Aug 26 (tracker date) | Silent, larger company — verify | Second OneStream AI req (MI); same fit, verify seniority | jobright Eng tracker |
+| XPO | Freight/logistics; large enterprise (non-FAANG) | Machine Learning Engineer (Hybrid, Boston) | https://jobright.ai/jobs/info/6a8f1b73382b237ac80c45bb | Aug 26 (tracker date) | Silent, larger company — verify | ML eng at scale w/ real data volume; logistics domain; gap: large-co immigration policy unknown | jobright Eng tracker |
+
+### Tier 2 — Worth a look (good fit, one caveat — mostly large-co visa-verify, or DS/DE not pure AI-eng)
+
+| Company | What they do / size | Role | Direct link | Posted (basis) | Visa posture | Fit note | Source |
+|---|---|---|---|---|---|---|---|
+| T-Mobile | Telecom; large enterprise | Associate AI Engineer (Bellevue) | https://jobright.ai/jobs/info/6a927ea4d18f75674827bea1 | Aug 29 | Silent, larger company — verify | Entry AI-eng title at scale; large co → real immigration policy, verify | jobright Eng tracker |
+| UnitedHealth Group | Healthcare/insurance; large enterprise | Associate AI/ML Engineer (Hybrid, Eden Prairie MN) | https://jobright.ai/jobs/info/6a91f1a18e596854533786dd | Aug 27 | Silent, larger company — verify | "Associate AI/ML" is on-target and entry-level; healthcare data; verify sponsorship | jobright Eng tracker |
+| New York Life | Insurance; large enterprise | Associate – Full-Stack AI Engineer (NY) | https://jobright.ai/jobs/info/6a90a904a19886486676284b | Aug 27 | Silent, larger company — verify | Full-stack AI eng (TS/React + LLM) maps to candidate's TS/React + RAG stack; verify visa | jobright Eng tracker |
+| Target | Retail; large enterprise | Data Engineer – Finance AI Solutions (Brooklyn Park MN) | https://jobright.ai/jobs/info/6a91cbfcc12c90443efc849f | Aug 29 | Silent, larger company — verify | DE role explicitly tied to AI solutions; dbt/Airflow fit; verify visa | jobright Eng tracker |
+| TheGuarantors | Insurtech (rental insurance); growth-stage startup | Data Engineer (NY) | https://jobright.ai/jobs/info/6a8dc84525fc4e7ae3dbdc87 | Aug 25 | Silent, small/startup — likely OK | Core DE (pipelines) at a startup; strong dbt/Airflow/SQL match | jobright Eng tracker |
+| Esri | GIS/mapping software; large private | Data Scientist I (St. Louis) | https://jobright.ai/jobs/info/6a3c3518882f121f56a33ce8 | Aug 29 | Silent, larger company — verify | "I" = entry DS; geospatial ML; solid analytics/ML fit, gap is GenAI angle | jobright DA tracker |
+| Amplify | K-12 edtech; mid-size | Associate Data Scientist (Remote) | https://jobright.ai/jobs/info/6a58f9ad4da96a42cfd8e4d7 | Aug 28 | Silent, larger company — verify | Remote, entry Associate DS; analytics/ML fit | jobright DA tracker |
+| Ibotta | Cashback/ad-tech; public, mid-large | Associate Decision Scientist (Denver) | https://jobright.ai/jobs/info/6a761412a26ccc369f833a82 | Aug 29 | Silent, larger company — verify | Entry decision science; experimentation/analytics; adjacent-not-core AI-eng | jobright DA tracker |
+| Upstart | AI lending fintech; public, mid-large | Applied Scientist (Remote) | https://jobright.ai/jobs/info/6a71f7e402d93145bf891a4b | Aug 28 | Silent, larger company — verify | AI-first fintech; "Applied Scientist" may want higher bar but remote + applied-ML fit | jobright Eng tracker |
+| The D. E. Shaw Group | Investment/quant firm; large | AI Engineer – Human Capital (NY) | https://jobright.ai/jobs/info/6a5484dcc8eb0843027b029e | Aug 29 | Silent, larger company — verify | Non-trading internal AI-eng role at a top firm; strong applied-AI fit, selective bar | jobright Eng tracker |
+| Slalom | Tech/mgmt consulting; large | Associate Consultant – AI Engineering (Atlanta) | https://jobright.ai/jobs/info/6a8f0e9df841e649a71905ec | Aug 26 | Silent, larger company — verify | Entry consulting AI-eng; client-facing delivery fit; consultancies sometimes restrict visa, verify | jobright Eng tracker |
+| Invenergy | Renewable energy developer; large private | Analyst, Applied AI (Chicago) | https://jobright.ai/jobs/info/6a8fd15ca19886486675e90e | Aug 25 | Silent, larger company — verify | Applied-AI analyst in energy; entry title; verify visa | jobright Eng tracker |
+| Crew | (MN employer, appears mid-size) | Data/Analytics Engineer (Oak Park Heights MN) | https://jobright.ai/jobs/info/6a90a6f2d96ad228f12628fa | Aug 27 | Unclear — verify | Analytics-engineer title (dbt-shaped) fits; company/visa unclear from tracker | jobright Eng tracker |
+| AAA Auto Club Enterprises | Auto/insurance services; large | Associate Data Engineer (Costa Mesa CA) | https://jobright.ai/jobs/info/6a91b945a27a2d3c9848979f | Aug 27 | Silent, larger company — verify | Entry DE; pipelines/SQL fit; large-co visa policy verify | jobright Eng tracker |
+| UST | IT services; large | Associate Data Engineer (Frisco TX) | https://jobright.ai/jobs/info/6a8dff92581f2d7bfdfea709 | Aug 25 | Unclear/conflicting | In-state (DFW) entry DE; IT-services visa dynamics vary; also has remote "MLOps Engineer" (6a922c018e596854533792be) | jobright Eng tracker |
+
+### Tier 3 — Long shots / needs verification / likely blocked
+
+| Company | What they do | Role | Direct link | Posted | Visa posture | Why Tier 3 | Source |
+|---|---|---|---|---|---|---|---|
+| SpaceX | Aerospace | Software Engineer, Inference (AI Data Eng) / ML Engineer, Surrogate Modeling | https://jobright.ai/jobs/info/6a85d1e274e02153f14587bb | Aug 29 | **Likely blocked** — ITAR US-person | Great roles but SpaceX requires US citizen/GC (ITAR); F-1 OPT almost always disqualified | jobright Eng tracker |
+| True Anomaly | Space/defense startup | Data Engineer I (Denver) | https://jobright.ai/jobs/info/6a8f7a742e254e06fb9ed7d5 | Aug 26 | **Likely blocked** — ITAR/defense | Space-defense → US-person requirement very likely; confirm before effort | jobright Eng tracker |
+| Booz Allen Hamilton | Federal consulting | Agentic AI Engineer / AI Engineer Junior / University Applied AI Software Developer / Data Engineer | https://jobright.ai/jobs/info/6a6caccbacb0a61f9dbc6542 | Aug 24–29 | **Likely blocked** — clearance/US-citizen | Multiple on-target AI/DE reqs but federal work typically needs clearance/citizenship; verify any that are commercial-side | jobright Eng tracker |
+| A-TEK, Inc. | Federal IT | Federal AI Solutions Engineer (Entry Level, McLean) | https://jobright.ai/jobs/info/6a8c54fa25fc4e7ae3db79d8 | Aug 24 | **Likely blocked** — federal/clearance | Entry AI-solutions title is tempting but "Federal" → US-person likely | jobright Eng tracker |
+| AMERICAN SYSTEMS | Federal IT | Data Engineer – Junior (Quantico VA) | https://jobright.ai/jobs/info/6a53a1edd007ee02d95fbfe7 | Aug 29 | **Likely blocked** — clearance | Quantico/federal → clearance almost certain | jobright Eng tracker |
+| ManTech | Federal IT | Data Scientist (Ashburn VA) | https://jobright.ai/jobs/info/6a69134ab22f1b56a602a918 | Aug 30 | **Likely blocked** — clearance | Federal contractor DS; TS/SCI typical | jobright DA tracker |
+| MetroStar / GRVTY | Federal IT (VA) | Associate Data Engineer / Data Engineer (Chantilly VA) | https://jobright.ai/jobs/info/6a28ed8a7061b51a3a5f8a45 | Aug 27–29 | **Likely blocked** — federal/clearance | VA-beltway federal DE roles; verify if any commercial | jobright Eng tracker |
+| Tata Consultancy Services | IT services | AI Engineer (Minneapolis) / Engineer AI (San Antonio) / Junior Data Engineer (Plano TX) | https://jobright.ai/jobs/info/6a60248db0f20036bc634e4d | Aug 25–29 | Unclear/conflicting | TX-local DE is tempting but TCS often requires existing work auth / has its own visa program; low odds for fresh OPT, verify | jobright Eng tracker |
+| Torentify | Obscure/unknown (WFH) | Machine Learning Engineer – WFH | https://jobright.ai/jobs/info/6a93dd4bd18f75674827ec54 | Aug 30 | Unclear — verify | Remote ML title but company legitimacy/size unverifiable from tracker; treat with caution | jobright Eng tracker |
+| SentiLink | Fraud/identity fintech; startup | Applied Scientist, PhD New Grad | https://jobright.ai/jobs/info/6a773a1b4817aa430704a247 | Aug 30 | Silent, small/startup — likely OK | On-target company/role but **PhD-targeted** new grad → MS candidate likely under bar | jobright Eng tracker |
+| Unity | Game engine; large | Machine Learning Engineer, New Grad (Bellevue) | https://jobright.ai/jobs/info/6a9047f48ffa38557e6cbe65 | Aug 27 | Silent, larger company — verify | On-target new-grad ML title, but req reads "2027 Start"/APAC-linked → timing + visa uncertain | jobright Eng tracker |
+
+### Recency
+All rows above carry a tracker "Date Posted" **within the 30-day window (Jul 31 – Aug 30 2026)**; dates are the jobright tracker's posted-date field (not JD-verified, since JD pages were egress-blocked). No separate "Recency unverified" section needed this run — anything without a datable source was dropped rather than logged.
+
+### Adjacent role titles encountered (not on the target list but plausibly fit this background)
+- **"Associate Decision Scientist"** (Ibotta) — experimentation/analytics, adjacent to Data Analyst/DS.
+- **"Full-Stack AI Engineer"** (New York Life) — pairs the TS/React + LLM stack the candidate has; worth adding to future search terms.
+- **"AI Solutions Consultant / Associate Consultant – AI Engineering"** (Novobi, Slalom) — client-facing applied-AI delivery, close cousin of Forward Deployed Engineer.
+- **"Analyst, Applied AI"** (Invenergy) — applied-AI under an "Analyst" title; easy to miss with engineer-only title searches.
+
+### Cadence / notes for future daily runs
+- **jobright 2026 trackers are still the reliable machine-readable spine** (Engineering New-Grad is the richest). speedyapply has rolled to **2027** and its "new grad" file is now intern-heavy — for FTE, lean on jobright, not speedyapply, going forward.
+- **This session's egress proxy blocked ALL JD/ATS/HN/community-board domains** (only `raw.githubusercontent.com` + WebSearch worked). If future runs hit the same wall, JD-level visa verification is impossible — flag it and keep visa buckets as inferred. **Community boards (Reddit/Discord/Slack) and HN could not be checked this run.**
+- Net-new this run was modest — the jobright depth only reaches ~7 days back for on-target AI/ML/DE titles (older rows age out), so the "30-day" reach is really "everything currently in the trackers," concentrated in the last week.
